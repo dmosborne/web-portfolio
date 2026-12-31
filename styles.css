@@ -108,6 +108,7 @@ display: none;
   width: 20rem;
   height: auto;
   flex-shrink: 0;
+  margin-bottom: 30px;
 }
 
 .html-img {
