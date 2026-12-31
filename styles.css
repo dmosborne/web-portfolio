@@ -112,13 +112,13 @@ display: none;
 }
 
 .html-img {
-  width: 15rem;
+  width: 10rem;
   mix-blend-mode: multiply;
   flex-shrink: 0;
 }
 
 .css-img {
-  width: 8rem;
+  width: 7rem;
   mix-blend-mode: multiply;
   flex-shrink: 0;
 }
